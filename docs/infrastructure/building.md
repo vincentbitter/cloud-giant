@@ -1,0 +1,1 @@
+Type (apartment, house, office, data center)

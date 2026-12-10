@@ -1,0 +1,6 @@
+- Type (fiber optic or copper)
+- Capacity
+- Network Card 1
+- Network Port 1
+- Network Card 2
+- Network Port 2

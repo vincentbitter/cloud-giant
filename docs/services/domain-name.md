@@ -1,0 +1,1 @@
+Domain names can be ordered via domain name registrars that have a contract with a certain domain name registry.

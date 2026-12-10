@@ -1,0 +1,6 @@
+[project]
+site_name = "Cloud Giant"
+site_url = "https://vincentbitter.github.io/cloud-giant"
+site_author = "Vincent Bitter"
+docs_dir = "docs"
+site_dir = "site"

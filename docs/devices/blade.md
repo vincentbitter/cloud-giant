@@ -1,0 +1,1 @@
+Enclosure can hold multiple blades.

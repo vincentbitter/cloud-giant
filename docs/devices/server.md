@@ -1,0 +1,1 @@
+- Type (rack, tower, single board)

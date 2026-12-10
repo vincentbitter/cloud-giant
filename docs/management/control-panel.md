@@ -1,0 +1,3 @@
+- Cloud Panel (Custom)
+- Webhosting Panel (also for mail/DNS/database)
+- VPS Panel
