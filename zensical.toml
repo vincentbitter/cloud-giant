@@ -1,6 +1,48 @@
 [project]
 site_name = "Cloud Giant"
 site_url = "https://vincentbitter.github.io/cloud-giant"
+repo_url = "https://github.com/vincentbitter/cloud-giant"
+repo_name = "vincentbitter/cloud-giant"
 site_author = "Vincent Bitter"
 docs_dir = "docs"
 site_dir = "site"
+copyright = "Copyright &copy; 2026 Cloud Giant"
+
+extra_css = [
+  "stylesheets/extra.css",
+]
+
+[project.extra.status]
+plan = "Not available yet"
+
+[project.extra]
+generator = false
+
+[project.theme]
+language = "en"
+
+# Palette toggle for automatic mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+primary = "custom"
+accent = "custom"
+
+# Palette toggle for light mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+primary = "custom"
+accent = "custom"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+primary = "custom"
+accent = "custom"

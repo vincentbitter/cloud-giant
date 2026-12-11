@@ -1,4 +1,12 @@
+---
+title: Mail Relay
+description: Outbound e-mail is complicated, but required by many customers.
+icon: lucide/mail-send
+status: plan
+---
+
 # Mail Relay (SMTP)
+
 Outbound e-mail is one of the most difficult things to do well. Not only it requires customers to setup their DNS correctly, the sender reputation of the server's IP is key. A few bad actors can get you blacklisted quickly, making the service useless and result into complaints fast.
 
 Large e-mail providers maintain a sender reputation for each IP addres. If they receive complaints of their users, or see a huge of e-mail incoming from an IP address that didn't do so before, they will decrease its reputation and block incoming e-mails. Therefore, it's important to warm the IP by first sending small batches of e-mails.
