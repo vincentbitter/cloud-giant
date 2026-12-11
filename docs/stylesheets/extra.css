@@ -4,10 +4,7 @@
   --md-primary-fg-color--dark: #0a2d7a;
 
   --md-accent-fg-color: #43e7ff;
-  --md-accent-fg-color--transparent: hsla(
-    #{hex2hsl(--md-accent-fg-color)},
-    0.1
-  );
+  --md-accent-fg-color--transparent: #43e7ff1a;
 }
 :root {
   --md-status--plan: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ban preview-icon"><circle cx="12" cy="12" r="10"/><path d="M4.929 4.929 19.07 19.071"/></svg>');
