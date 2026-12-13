@@ -1,6 +1,6 @@
 ---
 title: Cache
 description: Offer managed cache services to your cloud or webhosting customers.
-icon: lucide/shield-check
+icon: lucide/database-zap
 status: plan
 ---
