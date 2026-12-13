@@ -1,4 +1,5 @@
 [project]
+strict = true
 site_name = "Cloud Giant"
 site_url = "https://vincentbitter.github.io/cloud-giant"
 repo_url = "https://github.com/vincentbitter/cloud-giant"
@@ -20,6 +21,8 @@ generator = false
 
 [project.theme]
 language = "en"
+logo = "images/icon.png"
+favicon = "images/icon.png"
 features = [
   "navigation.tabs",
   "navigation.prune",
