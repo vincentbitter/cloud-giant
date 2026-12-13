@@ -20,6 +20,11 @@ generator = false
 
 [project.theme]
 language = "en"
+features = [
+  "navigation.tabs",
+  "navigation.prune",
+  "navigation.indexes"
+]
 
 # Palette toggle for automatic mode
 [[project.theme.palette]]
