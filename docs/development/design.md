@@ -1,6 +1,7 @@
 ---
 title: Design
 description: Visual design guidance for Cloud Giant.
+icon: lucide/palette
 ---
 
 # Visual Design
