@@ -13,13 +13,11 @@ Sending email reliably is harder than simply accepting a message. Recipient prov
 
 ## Deliverability and Abuse
 
-Customers need to configure their [DNS](dns.md) correctly for the domains they send from. Sender authentication, including SPF, DKIM, and DMARC, helps receiving providers verify that messages are authorized. Reverse DNS for sending IP addresses and consistent sender identities also contribute to a well-configured service.
-
 Good reputation takes time to establish and can be damaged by spam complaints, invalid recipients, compromised accounts, or sudden changes in sending volume. Increase sending gradually when introducing a new IP or domain, and investigate delivery problems rather than repeatedly changing infrastructure. Public blocklists are one signal among many; removal from a list does not guarantee that messages will reach inboxes.
 
 Some customers might demand a dedicated IP on the mail relay service. It's important the IP you hand them has a good reputation by first sending enough consistent, legitimate traffic.
 
-Protect the service with strong customer selection, sensible quotas, and abuse monitoring (spamfilters). Preventing and containing abuse protects deliverability for other customers.
+Protect the service with strong customer selection, sensible quotas, and abuse monitoring. Preventing and containing abuse protects deliverability for other customers.
 
 ## Operations and Reliability
 
@@ -32,3 +30,11 @@ Centralizing outbound email makes it easier to maintain authentication, monitor 
 **Growing provider**: Centralize sending where it improves visibility and abuse handling. Invest in spamfilters and offer dedicated IPs to those wo require it.
 
 **Cloud provider**: Offer mail relay as a separate service with flexible pay-as-you-go quotas. Design for abuse prevention and delivery monitoring from the start; raw sending volume alone is not a useful measure of service quality.
+
+## How to setup
+
+Start with a VPS or dedicated server running an [operating system](../software/operating-system.md), then install [SMTP server software](../software/smtp-server.md). Add a [spam filter](../software/spam-filter.md) or equivalent abuse controls to protect the service and its shared sending reputation.
+
+Give the server at least one public IP address, or put it behind a [load balancer](load-balancer.md) with one.
+
+Use the [client portal](../software/client-portal.md) for ordering and billing, and a [webhosting control panel](../software/control-panel.md) or cloud console to provision customer credentials, quotas, and sending options.

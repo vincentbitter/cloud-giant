@@ -21,9 +21,7 @@ Customers can buy DNS as a standalone service or receive it as part of another p
 
 Domain registration and DNS are separate services: a customer can register a [domain name](domain-name.md) with one provider and use another provider's DNS. For public DNS to work, the domain must be delegated to the chosen authoritative name servers through its registrar.
 
-## Zones and Records
-
-A DNS zone contains records for a domain or part of a domain. Customers manage those records through a [control panel](../software/control-panel.md); the name servers then answer queries using the zone's configuration.
+Customers configure their DNS zones and records through a [control panel](../software/control-panel.md). The [DNS server software](../software/dns-server.md) hosts the zone data and answers queries for the domains.
 
 ## Hosting and Reliability
 
