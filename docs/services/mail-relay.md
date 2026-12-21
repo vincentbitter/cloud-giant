@@ -1,20 +1,34 @@
 ---
 title: Mail Relay
-description: Outbound e-mail is complicated, but required by many customers.
+description: Send customer email through a managed outbound mail service.
 icon: lucide/mail-send
 status: plan
 ---
 
-# Mail Relay (SMTP)
+# Mail Relay
 
-Outbound e-mail is one of the most difficult things to do well. Not only it requires customers to setup their DNS correctly, the sender reputation of the server's IP is key. A few bad actors can get you blacklisted quickly, making the service useless and result into complaints fast.
+A mail relay sends email on behalf of customers' websites, applications, and mailboxes. It accepts messages from an authorized customer or service and delivers them to the recipients' mail providers. Customers expect outbound email to be included with a [mailbox](mailbox.md), while applications and cloud services often need a separate way to send notifications.
 
-Large e-mail providers maintain a sender reputation for each IP addres. If they receive complaints of their users, or see a huge of e-mail incoming from an IP address that didn't do so before, they will decrease its reputation and block incoming e-mails. Therefore, it's important to warm the IP by first sending small batches of e-mails.
+Sending email reliably is harder than simply accepting a message. Recipient providers use a range of signals to decide whether to accept, reject, or filter mail. These include the sending IP and domain's reputation, authentication, recipient complaints, and sending patterns. Poor practices by one customer can affect delivery for other customers who share the service.
 
-Apart from e-mail providers tracking the IP reputation, there are also public blacklists. If IPs are reported there, or IPs sent e-mail to honeypots, the IP will be listed for a certain time. E-mail providers adjust the IP reputation if an IP is listed on such a blacklist. This can be minor or major, depending on the reputation of the blacklist.
+## Deliverability and Abuse
 
-IP warming, strong customer selection, abuse handling, and spam filters can help reduce the risk of being flagged. If an IP is blacklisted, you can pay the fine to get removed, or rotate IPs and start over again building a better sender reputation. Some customers are willing to pay extra for a dedicated IP.
+Customers need to configure their [DNS](domain-name-server.md) correctly for the domains they send from. Sender authentication, including SPF, DKIM, and DMARC, helps receiving providers verify that messages are authorized. Reverse DNS for sending IP addresses and consistent sender identities also contribute to a well-configured service.
 
-When offering inbound mail services, people expect outbound mail to be included. A typical mailbox user sends 10 to 50 e-mails a month. The e-mails can be sent from same server hosting the mailbox, or a centralized Mail Relay. Centralizing SMTP as a standalone service makes it easier to manage the sender reputation, but also impacts many users if it fails.
+Good reputation takes time to establish and can be damaged by spam complaints, invalid recipients, compromised accounts, or sudden changes in sending volume. Increase sending gradually when introducing a new IP or domain, and investigate delivery problems rather than repeatedly changing infrastructure. Public blocklists are one signal among many; removal from a list does not guarantee that messages will reach inboxes.
 
-Pricing of outbound e-mail can be based on a maximum number of e-mail per month or a fee per sent e-mail. For mailbox users and regular webhosting packages, a lower fixed limit is fine. They don't like to pay per e-mail. Cloud customers like to be more flexible and select larger or pay-as-you-go deals.
+Some customers might demand a dedicated IP on the mail relay service. It's important the IP you hand them has a good reputation by first sending enough consistent, legitimate traffic.
+
+Protect the service with strong customer selection, sensible quotas, and abuse monitoring (spamfilters). Preventing and containing abuse protects deliverability for other customers.
+
+## Operations and Reliability
+
+Centralizing outbound email makes it easier to maintain authentication, monitor delivery, and handle abuse than running an independent mail server for every product. It also creates a shared dependency: if the relay is unavailable or its reputation is damaged, many customers may be affected. Monitor delivery and queue health, and retain enough capacity for normal peaks.
+
+## Strategic Recommendations
+
+**New provider, limited budget**: Include a modest sending allowance with mailboxes and webhosting. Use an established external relay if operating your own service would be too costly or difficult to maintain.
+
+**Growing provider**: Centralize sending where it improves visibility and abuse handling. Invest in spamfilters and offer dedicated IPs to those wo require it.
+
+**Cloud provider**: Offer mail relay as a separate service with flexible pay-as-you-go quotas. Design for abuse prevention and delivery monitoring from the start; raw sending volume alone is not a useful measure of service quality.
