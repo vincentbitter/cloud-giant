@@ -15,7 +15,20 @@ A control panel is the primary interface for customers to manage their digital s
 
 Webhosting demand feature-rich panels. Shared hosting accounts require file, database, email, DNS, and SSL management, but also resource monitoring and backups. Optionally features like application installers and webstatistics can be offered. Resellers add another layer of complexity with multi-account management, resource allocation, and branding capabilities.
 
-Commercial off-the-shelf and free open-source control panels are available for webhosting that cover the required features. Also, if DNS, databases or e-mail is offered as a standalone service, a webhosting control panel can be used.
+Commercial off-the-shelf and free open-source control panels are available for webhosting that cover the required features. Also, if DNS, databases or email is offered as a standalone service, a webhosting control panel can be used.
+
+Features:
+
+- Application installer
+- Backups
+- Databases
+- DNS
+- Email accounts
+- File management
+- FTP accounts
+- Reseller accounts
+- Webmail
+- Webstatistics
 
 ### VPS Control Panel
 
@@ -23,9 +36,31 @@ For Virtual Private Servers (VPS) customers need power controls, console access,
 
 Commercial off-the-shelf and free open-source control panels are available to manage a VPS.
 
+Features:
+
+- VPS management
+- Firewall configuration
+- Backups
+
 ### Cloud Console
 
-Combining different cloud services into a single offering, require an extensive cloud console. This kind of control panel must always be custom built. It can offer support for Cache, CDN, Containers, Databases, DNS, Load Balancers, Mail Relays, Mailboxes, Object Storage, Serverless Functions, VPS and VPN Gateways.
+Combining different cloud services into a single offering, require an extensive cloud console. This kind of control panel must always be custom built.
+
+Features:
+
+- Cache
+- CDN
+- Containers
+- Databases
+- DNS
+- Load balancers
+- Mail relays
+- Mailboxes
+- Networking
+- Object storage
+- Serverless functions
+- VPN gateways
+- VPS management
 
 ## Obtaining a Control Panel
 

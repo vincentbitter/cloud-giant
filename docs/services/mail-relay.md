@@ -13,7 +13,7 @@ Sending email reliably is harder than simply accepting a message. Recipient prov
 
 ## Deliverability and Abuse
 
-Customers need to configure their [DNS](domain-name-server.md) correctly for the domains they send from. Sender authentication, including SPF, DKIM, and DMARC, helps receiving providers verify that messages are authorized. Reverse DNS for sending IP addresses and consistent sender identities also contribute to a well-configured service.
+Customers need to configure their [DNS](dns.md) correctly for the domains they send from. Sender authentication, including SPF, DKIM, and DMARC, helps receiving providers verify that messages are authorized. Reverse DNS for sending IP addresses and consistent sender identities also contribute to a well-configured service.
 
 Good reputation takes time to establish and can be damaged by spam complaints, invalid recipients, compromised accounts, or sudden changes in sending volume. Increase sending gradually when introducing a new IP or domain, and investigate delivery problems rather than repeatedly changing infrastructure. Public blocklists are one signal among many; removal from a list does not guarantee that messages will reach inboxes.
 

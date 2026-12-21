@@ -18,14 +18,14 @@ Mailbox service is a familiar part of many webhosting packages. Customers expect
 | **Mailbox**                                       | Give users individual inboxes to receive and store their emails and access it via IMAP or POP3.                             |
 | **Spam and malware filtering**                    | Reduce unwanted or harmful messages before they reach the inbox.                                                            |
 | **[Control panel](../software/control-panel.md)** | Let customers setup and manage their mailboxes, and access and organize their messages in a browser via a webmail.          |
-| **[DNS](domain-name-server.md)**                  | Direct incoming mail to the service using MX records; related authentication records help recipients assess outgoing email. |
+| **[DNS](dns.md)**                                 | Direct incoming mail to the service using MX records; related authentication records help recipients assess outgoing email. |
 | **[Mail relay](mail-relay.md)**                   | Allow users to send messages, subject to its limits and policies.                                                           |
 
 ## Hosting and Reliability
 
 Email contains personal and business information, so customers care about confidentiality, access control, and dependable data handling. Losing messages or making mailboxes unavailable can disrupt their work. Plan for backups and recovery, monitor storage and service health, and make sure security is in place.
 
-Incoming mail depends on correct [DNS](domain-name-server.md) records and reachable mail servers. Spam filtering is also central to the customer experience: weak filtering lets unwanted mail through, while overly aggressive filtering can hide legitimate messages. Provide a way to review quarantined mail or report filtering problems where appropriate.
+Incoming mail depends on correct [DNS](dns.md) records and reachable mail servers. Spam filtering is also central to the customer experience: weak filtering lets unwanted mail through, while overly aggressive filtering can hide legitimate messages. Provide a way to review quarantined mail or report filtering problems where appropriate.
 
 Running mailbox infrastructure requires ongoing maintenance, storage, filtering capacity, and operational support. Using an external mail platform can reduce that burden, but affects costs.
 

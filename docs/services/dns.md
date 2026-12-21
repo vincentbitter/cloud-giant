@@ -5,7 +5,7 @@ icon: lucide/milestone
 status: plan
 ---
 
-# Domain Name Server (DNS)
+# Domain Name System (DNS)
 
 DNS connects names to the information needed to reach internet services. Websites use it to find servers, email uses it to find mail servers, and applications use it to locate other services. A reliable DNS service is therefore important even when it generates little direct revenue.
 
@@ -40,3 +40,11 @@ Highly available DNS alone does not make a website or application highly availab
 **Growing provider**: Consider centralizing DNS as the number of webhosting servers increases. Separate name servers and locations can reduce shared failure risks, but add infrastructure and operational costs.
 
 **Cloud or specialist provider**: Offer public DNS for internet-facing services and private DNS for internal cloud names where needed. A standalone offering needs dependable operation and convenient management to compete with free registrar-provided DNS.
+
+## How to setup
+
+To setup a DNS service, ensure you have a VPS or Dedicated server available and install a [DNS server](../software/dns-server.md) on it. Allow customers to sign up via a [client portal](../software/client-portal.md), and configure their DNS zones via a webhosting or cloud [control panel](../software/control-panel.md) with a DNS feature.
+
+For a more robust DNS service, up to four DNS servers can be combined in DNS server group. Each server must have its own public IP address. When creating the sales product, the DNS server group must be selected.
+
+More DNS server instances can be combined by using a [floating IP](../networking/ip-addresses.md) or [load balancer](load-balancer.md). This way, multiple servers are behind a single IP.
