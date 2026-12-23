@@ -7,6 +7,18 @@ tools:
   - execute
   - write
   - read
+  - github/*/github/add_issue_comment
+  - github/*/github/issue_read
+  - github/*/github/issue_write
+  - github/*/github/list_issues
+  - github/*/github/list_pull_requests
+  - github/*/github/list_releases
+  - github/*/github/pull_request_read
+  - github/*/github/search_issues
+  - github/*/github/search_pull_requests
+  - github/*/github/sub_issue_write
+  - github/*/github/update_issue_comment
+  - github/*/github/update_issue_status
 ---
 Prioritize features based on business value and player impact. Assign work to team members based on their skills and role.
 
