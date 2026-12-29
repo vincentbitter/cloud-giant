@@ -7,6 +7,7 @@ tools:
   - execute
   - write
   - read
+  - github/*
 ---
 Prioritize features based on business value and player impact. Assign work to team members based on their skills and role.
 
